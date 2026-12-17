@@ -6,6 +6,11 @@
 
 > 机检过了 ≠ 这章能用。脚本只筛「便宜的那一半」：字数、句长、禁词、对话占比、物件密度、跨章复用、称呼越权等；推进点是否达成、人物是否崩、伏笔自不自然，仍要人来判断。
 
+## 下载
+
+- **免安装 exe（Windows）**：夸克网盘 https://pan.quark.cn/s/6bcc941abc64 （分享口令 `/~15ff3d3ISm~:/`，登录夸克后下载 `novel-workbench-v0.3-win64.zip`；解压后整个文件夹一起保留，`_internal` 是零件目录）
+- **源码**：本仓库右上角 **Code → Download ZIP**，或见下方 Releases。
+
 ## 环境要求
 
 - Windows（当前只在 Windows 本机实测过）
