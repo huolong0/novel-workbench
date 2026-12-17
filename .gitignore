@@ -1,0 +1,24 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# ---- 打包产物 ----
+build/
+dist/
+*.zip
+*.exe
+
+# ---- 本机配置：书库路径、API 地址与密钥，不入库 ----
+.workbench_gui.json
+
+# ---- 自检临时书（正常落在系统临时目录，这里兜底） ----
+_tmp_*/
+
+# ---- 自检留证截图 ----
+自检截图-*.png
+界面截图-*.png
+
+# ---- 编辑器 / 系统 ----
+Thumbs.db
+.DS_Store

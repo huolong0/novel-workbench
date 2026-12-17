@@ -1,0 +1,11 @@
+{
+  "books": [],
+  "book": "",
+  "api": {
+    "base_url": "https://api.example.com/v1",
+    "api_key": "在这里填你自己的密钥，不要提交真实密钥",
+    "model": "模型名",
+    "temperature": 0.85,
+    "timeout": 300
+  }
+}
